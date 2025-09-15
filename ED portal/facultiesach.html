@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faculty Achievements</title>
+  <link rel="stylesheet" href="branch.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f6f8;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color:#5c4a8f; /*#003366; */
+      margin-bottom: 40px;
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 300px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .faculty-name {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #5c4a8f;/*#004080; */
+      margin-bottom: 10px;
+    }
+
+    .achievement {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin-bottom: 15px;
+    }
+
+    .refer-button {
+      display: inline-block;
+      padding: 8px 16px;
+      background-color:#5c4a8f;/* #004080; */
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      transition: background-color 0.3s ease;
+    }
+
+    .refer-button:hover {
+      background-color:#3cc8aa; /*#0066cc; */
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Faculty Achievements</h1>
+
+  <div class="card-container">
+
+    <div class="card">
+      <div class="faculty-name">Dr.K Murugeshwari</div>
+      <div class="achievement">
+        Funded Project Spear Grant<br>
+        Assessments of Answer scripts based on Generative AI
+      </div>
+      <a href="dRk.html" class="refer-button">Refer Here</a>
+    </div>
+
+    <div class="card">
+      <div class="faculty-name">Dr.Suneet Joshi</div>
+      <div class="achievement">
+        
+      </div>
+      <a href="drs.html" class="refer-button">Refer Here</a>
+    </div>
+
+    <div class="card">
+      <div class="faculty-name">Dr. Bandla Pavan Babu</div>
+      <div class="achievement">
+        Awarded Best Faculty of the Year 2024. Supervised 5 successful student startup projects in EdTech.
+      </div>
+      <a href="drp.html" class="refer-button">Refer Here</a>
+    </div>
+
+    <div class="card">
+      <div class="faculty-name">Dr.Javed Sheikh</div>
+      <div class="achievement">
+        Published a book on “Learning Analytics”. Contributed to National Curriculum Development Board.
+      </div>
+      <a href="drj.html" class="refer-button">Refer Here</a>
+    </div>
+
+  </div>
+    <a href="studybr.html" class="back-button">Back to Home</a>
+  
+
+    <script>
+        var topBtn = document.getElementById("topBtn");
+
+        topBtn.onclick = function() {
+            document.body.scrollTop = 0; // For Safari
+            document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
+        }
+    </script>
+
+  <footer>
+    &copy; 2025 VIT Bhopal | School of Computing Science & Engineering
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dr. K Murugeswari - Achievements</title>
+   <link rel="stylesheet" href="branch.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f0f2f5;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #5c4a8f;/*#003366; */
+      margin-bottom: 40px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background-color: #ffffff;
+      padding: 20px;
+      margin-bottom: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .profile-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .profile-header img {
+      width: 150px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .profile-header .text {
+      flex: 1;
+    }
+
+    .profile-name {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #004080;
+    }
+
+    .description {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-top: 10px;
+    }
+
+    .title {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #004080;
+      margin-bottom: 10px;
+    }
+
+    .certificate-img {
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    .certificate-img img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      text-decoration: none;
+      background: color #5c4a8f;  /*#004080*/
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      transition: background-color 0.3s ease;
+    }
+
+    .back-link:hover {
+      background: color #3cc8aa;/* #0066cc; */
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Dr. K Murugeshwari</h1>
+
+  <div class="container">
+
+    <!-- Profile Card -->
+    <div class="card">
+      <div class="profile-header">
+        <img src="pc maam achivement1.png" alt="Dr. Kunal Deshmukh" />
+        <div class="text">
+          <div class="profile-name">Dr. K Murugeshwari</div>
+          <div class="description">
+            Assessments of Answer scripts based on Generative AI.<br>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Book Publication Card with Certificate -->
+    <div class="card">
+      <div class="title">📘 Book Publication</div>
+      <div class="description">
+      Dr. K. Murugeswari, Dr.S.Poonkuntran and two more
+      editors published their Edited Book Titled "Deep
+      Learning for Smart Healthcare: Trends,
+      Challenges, and Applications".
+      </div>
+      <div class="certificate-img">
+        <img src="book.png" alt="Book Publication Certificate">
+      </div>
+    </div>
+
+    <!-- UK Patent Card with Certificate -->
+    <div class="card">
+      <div class="title">🇬🇧 UK Patent - Smart Learning System Design</div>
+      <div class="description">
+        Granted a UK Patent for the design and development of a <strong>Smart Learning System</strong> that uses adaptive AI to enhance individualized learning experiences in digital classrooms.
+      </div>
+      <div class="certificate-img">
+        <img src="uk design.png" alt="UK Patent Certificate">
+      </div>
+    </div>
+
+    <div style="text-align: center;">
+      <a href="facultiesach.html" class="back-link">← Back to Faculty Achievements</a>
+    </div>
+
+  </div>
+   <a href="studybr.html" class="back-button">Back to Study</a>
+    <button id="topBtn" title="Go to top">Top</button>
+
+    <script>
+        var topBtn = document.getElementById("topBtn");
+
+        topBtn.onclick = function() {
+            document.body.scrollTop = 0; // For Safari
+            document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
+        }
+    </script>
+
+  <footer>
+    &copy; 2025 VIT Bhopal | School of Computing Science & Engineering
+  </footer>
+
+</body>
+</html>
